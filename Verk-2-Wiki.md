@@ -6,13 +6,17 @@ tekur merki að ljúka fullri ON-OFF hringrás
 
 ## Afhverju skilar analogRead() heiltölu á bilinu 0-1023?
 ### Vegna þess að hliðstæða til stafræna breytirinn (analogRead) er tíu bita tæki og PWM teljarinn (analogWrite) er átta bita.
+## kóði
 [code](https://github.com/fannarfent/VESM2VT05BU/blob/main/Fade.ino)
+## video
+[video](https://github.com/fannarfent/VESM2VT05BU/blob/main/video0%20(4).mp4)
 
 # 2. HC-SR04 Ultrasonic Sensor.
 
 ## Hversu nákvæmur er sendorið:
  
 ### 2cm til 400cm
+## kóðinn
 [code](https://github.com/fannarfent/VESM2VT05BU/blob/main/sketch_mar23b.ino)
 ## video af sensor í gangi
 
@@ -34,5 +38,7 @@ tekur merki að ljúka fullri ON-OFF hringrás
 # 4. Ultrasonic og LCD
 ## Hvernig getur hitastig og raki úti haft áhrif á fjarlægðarmælingar með HC-SR04?
 ### það getur truflað hljóðbýlgjunar sem sensorið sendir frá sér
+## link að kóða
 [code](https://github.com/fannarfent/VESM2VT05BU/blob/main/lcd_gaming.ino.ino)
+## link að video
 [video af þessu](https://github.com/fannarfent/VESM2VT05BU/blob/main/FullSizeRender.mov)
