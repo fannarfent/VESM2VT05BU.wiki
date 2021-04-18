@@ -1,4 +1,4 @@
-### Verkefni 4 - Mótorar (7%)
+# Verkefni 4 - Mótorar (7%)
 
 # 4.1. Rafþéttar (e. capasitors) og Transistorar (1%)
 ## Hver er munurinn á rafhlöðu og rafþétti?
