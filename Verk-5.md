@@ -5,7 +5,7 @@
 ###
 ## Hvað eru volatile breytur?
 ###
-#5.4
+# 5.4
 [video](https://www.youtube.com/watch?v=FUS2ncRHurc&ab_channel=lilice)
 ## 5. Til hvers er IRQ pinninn og hvernig væri hægt að nota hann td. fyrir fjarstýrða bílinn?
 ### hægt að nota til að staðfesta að skipunnin sem var sent hafi náðst til réttan stað
