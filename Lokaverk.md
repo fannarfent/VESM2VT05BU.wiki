@@ -13,6 +13,8 @@
 ### hér sjáum við alla þessa hluti í samstarfi við hvor annað
 
 [Full virkt](https://youtube.com/shorts/svjCcLW5M1c?feature=share)
+## Stefnuljós 
+[Stefnuljós](https://youtube.com/shorts/HSsvhqq2WxI?feature=share)
 ## Framhlið
 ### ![Framan](https://github.com/fannarfent/VESM2VT05BU/blob/main/B%C3%ADll/Fram.jpg?raw=true)
 ## Hlið 1
